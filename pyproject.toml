@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lng-quant"
+version = "0.1.0"
+description = "Reproducible LNG market-data research and cargo optimisation simulator."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Sid09-eng" }]
+dependencies = [
+    "httpx==0.29.0",
+    "pyarrow==19.0.1",
+    "PyYAML==6.0.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.4.2",
+]
+
+[project.scripts]
+lng-quant-eia = "lng_quant.ingestion.eia:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]

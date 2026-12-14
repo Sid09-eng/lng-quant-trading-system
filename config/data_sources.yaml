@@ -1,0 +1,16 @@
+eia_henry_hub:
+  source: U.S. Energy Information Administration (EIA)
+  source_url: https://www.eia.gov/opendata/
+  api_base_url: https://api.eia.gov/v2
+  route: natural-gas/pri/fut/data/
+  series_id: RNGWHHD
+  benchmark: HENRY_HUB
+  frequency: daily
+  canonical_currency: USD
+  canonical_unit: USD/MMBtu
+  accepted_source_units:
+    - Dollars per Million Btu
+    - $/MMBtu
+    - USD/MMBtu
+  access: Free API key required; key must be supplied through EIA_API_KEY.
+  licensing_note: Preserve the EIA source attribution and verify terms before redistribution.

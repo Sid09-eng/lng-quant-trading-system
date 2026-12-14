@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Generated research data: preserve locally, never commit it by default.
+data/raw/**
+data/bronze/**
+data/silver/**
+data/gold/**
+!data/**/.gitkeep
+
+# Tooling and operating-system files
+.coverage
+htmlcov/
+.DS_Store

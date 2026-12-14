@@ -1,0 +1,19 @@
+{
+  "response": {
+    "data": [
+      {
+        "period": "2024-01-02",
+        "series": "RNGWHHD",
+        "units": "Dollars per Million Btu",
+        "value": "2.710"
+      },
+      {
+        "period": "2024-01-03",
+        "series": "RNGWHHD",
+        "units": "Dollars per Million Btu",
+        "value": "2.640"
+      }
+    ]
+  },
+  "synthetic_fixture": true
+}
